@@ -1,0 +1,1 @@
+https://web.archive.org/web/20200814221944/https://www.doranobi-fansub.id/batch/
