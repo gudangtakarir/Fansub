@@ -191,7 +191,6 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "obsidian-git:Open Git source control": false,
       "remotely-save:Remotely Save": false,
       "switcher:Buka peralih cepat": false,
       "graph:Buka tampilan grafik": false,
