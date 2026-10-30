@@ -1,0 +1,3 @@
+samehadaku.college
+
+sosmed & forum
