@@ -11,13 +11,14 @@
             "id": "8932452960dda73b",
             "type": "leaf",
             "state": {
-              "type": "bases",
+              "type": "markdown",
               "state": {
-                "file": "Daftar Fansub.base",
-                "viewName": "Tampilan"
+                "file": "Rencana Download.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-list",
-              "title": "Daftar Fansub"
+              "icon": "lucide-file",
+              "title": "Rencana Download"
             }
           },
           {
@@ -262,16 +263,15 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
-      "obsidian-git:Open Git source control": false,
-      "remotely-save:Remotely Save": false
+      "obsidian-git:Open Git source control": false
     }
   },
   "active": "8932452960dda73b",
   "lastOpenFiles": [
     "Samehadaku.md",
-    "Tanpa judul.md",
     "Rencana Download.md",
     "Daftar Fansub.base",
+    "Tanpa judul.md",
     "PNTL.md",
     "DoraNobi Fansub Indonesia.md",
     "Lulusubs.md",
