@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Rencana Download.md",
+                "file": "Samehadaku.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Rencana Download"
+              "title": "Samehadaku"
             }
           },
           {
@@ -185,9 +185,19 @@
           "icon": "lucide-bookmark",
           "title": "Penanda"
         }
+      },
+      {
+        "id": "7d351c209e536806",
+        "type": "leaf",
+        "state": {
+          "type": "notebook-navigator",
+          "state": {},
+          "icon": "notebook-navigator",
+          "title": "Notebook Navigator"
+        }
       }
     ],
-    "currentTab": 0
+    "currentTab": 5
   },
   "right": {
     "id": "00f03a7ea57398a2",
@@ -263,13 +273,16 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
-      "obsidian-git:Open Git source control": false
+      "obsidian-git:Open Git source control": false,
+      "notebook-navigator:Notebook Navigator": false,
+      "omnisearch:Omnisearch": false
     }
   },
   "active": "8932452960dda73b",
   "lastOpenFiles": [
-    "Samehadaku.md",
+    "g.md",
     "Rencana Download.md",
+    "Samehadaku.md",
     "Daftar Fansub.base",
     "Tanpa judul.md",
     "PNTL.md",
